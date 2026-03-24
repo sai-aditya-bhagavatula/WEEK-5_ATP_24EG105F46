@@ -1,0 +1,23 @@
+body {
+    background-color: white;
+    font-family: Arial;
+}
+
+.table1 {
+    width: 70%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: white;
+    border: 3px solid black;
+}
+
+.table1 th,
+.table1 td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.table1 th {
+    background-color: silver;
+}

@@ -1,0 +1,83 @@
+/* Layout with Flexbox */
+body {
+    background-color: DarkSlateGray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.browser-window {
+    background-color: PowderBlue;
+    width: 90%;
+    max-width: 1000px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.top-nav {
+    background-color: White;
+    height: 25px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.app-container {
+    background-color: White;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.main-header {
+    background-color: Teal;
+    color: White;
+    text-align: center;
+    padding: 15px;
+}
+
+h1 {
+    margin: 0;
+    letter-spacing: 3px;
+    font-size: 20px;
+}
+
+/* The Grid System */
+.user-grid {
+    display: grid;
+    grid-template-columns: 80px 120px 180px 120px 1fr;
+}
+
+.grid-row {
+    display: contents;
+}
+
+.grid-row > div {
+    padding: 15px;
+    border-bottom: 1px solid LightCyan;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+}
+
+/* Header Specific Colors */
+.header-row > div {
+    background-color: LightBlue;
+    color: CadetBlue;
+    font-weight: bold;
+    border-bottom: none;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: Gray;
+}
+
+.comment {
+    font-size: 11px;
+    color: DimGray;
+    line-height: 1.3;
+}
